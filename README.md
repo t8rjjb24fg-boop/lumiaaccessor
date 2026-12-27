@@ -1,2 +1,2 @@
-# lumiaaccessor
+# lumiaaccessory
 LUMİA ACCESSORY ONLINE STORY
